@@ -488,7 +488,9 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "LCSC Imports"
+    ],
     "pinned_symbol_libs": []
   },
   "meta": {
@@ -529,7 +531,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "drawings/DXF/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
