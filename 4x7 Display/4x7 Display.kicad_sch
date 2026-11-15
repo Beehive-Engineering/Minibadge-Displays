@@ -15341,7 +15341,7 @@
 				)
 			)
 		)
-		(property "Value" "SYS_FUSED"
+		(property "Value" "SYS"
 			(at 260.35 187.452 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20635,9 +20635,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board no)
+		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "56c7709a-7e5b-40fa-86af-292e83cd230c")
 		(property "Reference" "SW2"
 			(at 365.76 55.88 0)
@@ -32177,7 +32177,7 @@
 				)
 			)
 		)
-		(property "Value" "SYS_FUSED"
+		(property "Value" "SYS"
 			(at 156.21 158.242 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32485,7 +32485,7 @@
 				)
 			)
 		)
-		(property "Value" "SYS_FUSED"
+		(property "Value" "SYS"
 			(at 156.21 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33336,7 +33336,7 @@
 				)
 			)
 		)
-		(property "Value" "SYS_FUSED"
+		(property "Value" "SYS"
 			(at 156.21 187.452 0)
 			(show_name no)
 			(do_not_autoplace no)
